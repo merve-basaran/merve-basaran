@@ -23,7 +23,7 @@
 name: Merve Başaran
 role: Computer Engineering Student
 university: RWTH Aachen University
-year: 3rd Year (B.Sc.)
+year: 2nd Year (B.Sc.)
 location: Aachen, Germany
 focus: Systems Programming, OOP, Low-Level Development
 ```
